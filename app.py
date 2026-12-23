@@ -13,7 +13,7 @@ def home():
 
     items = "".join(f"<li>{task}</li>" for task in tasks)
     return f"""
-    <html><head><title>Student Task Tracker</title></head>
+    <html><head><title>Student Task Tracker-Version 2</title></head>
     <body style='font-family:Arial; margin:40px'>
       <h1>Student Task Tracker</h1>
       <form method='post'>
